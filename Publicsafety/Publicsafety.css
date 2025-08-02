@@ -1,0 +1,35 @@
+
+    body {
+      background: linear-gradient(to right, #f8f9fa, #e8f0fe);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url(/images/Publicsafety.jpg);
+       
+    }
+
+    .form-container {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+
+    h2 {
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    label {
+      font-weight: 500;
+    }
+
+    .btn-success {
+      background-color: #1abc9c;
+      border: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-success:hover {
+      background-color: #16a085;
+      transform: scale(1.02);
+    }
+ 
